@@ -19,6 +19,16 @@
     <td class="tg-yw4l">Connection Pooling is used</td>
     <td class="tg-yw4l">Establishes a new connection every time</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">Its more stable</td>
+    <td class="tg-yw4l"></td>
+  </tr>
 </table>
 
-We need to **choose** **"Apache DBCP"** because it supports connection pooling.[Reference Url](https://stackoverflow.com/questions/17945137/spring-drivermanagerdatasource-vs-apache-basicdatasource)
+We need to **choose** **"Apache DBCP"** because it supports connection pooling.
+
+**References:**
+
+[Apache DBCP Vs Spring DriverManagerSource](https://stackoverflow.com/questions/17945137/spring-drivermanagerdatasource-vs-apache-basicdatasource)
+
+[Stability of DBCP](https://www.mkyong.com/hibernate/how-to-configure-dbcp-connection-pool-in-hibernate/)
