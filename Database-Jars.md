@@ -75,9 +75,9 @@ We need to **choose** **"Apache DBCP"** because it supports connection pooling.
 
 **3.Hibernate Jar**
 
-      Hibernate Core Jar is used to use hibernate directly/indirectly.(i.e Even if we use HibernateTemplate from Springframework it access Hibernate Core jar internally),so its mandatory to be included
+      Hibernate Core Jar is used to use hibernate directly/indirectly.(i.e Even if we use HibernateTemplate from Springframework it access Hibernate Core jar internally)
 
-[Hibernate Jar](https://mvnrepository.com/artifact/org.hibernate/hibernate-core) uses proxy classes from [Javassist](https://mvnrepository.com/artifact/org.javassist/javassist)
+[Hibernate Jar](https://mvnrepository.com/artifact/org.hibernate/hibernate-core) uses proxy classes from [Javassist](https://mvnrepository.com/artifact/org.javassist/javassist) .So its mandatory to include javassist jar along with Hibernate Core jar.
 
 References:
 
