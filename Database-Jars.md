@@ -79,6 +79,8 @@ We need to **choose** **"Apache DBCP"** because it supports connection pooling.
 
 [Hibernate Jar](https://mvnrepository.com/artifact/org.hibernate/hibernate-core) uses proxy classes from [Javassist](https://mvnrepository.com/artifact/org.javassist/javassist) .So its mandatory to include javassist jar along with Hibernate Core jar.
 
-References:
+**References:**
 
 [Javassist Usage for Hibernate](https://stackoverflow.com/questions/7297565/javassist-what-is-the-main-idea-and-where-real-use)
+
+[Issue Javassist fixes](https://stackoverflow.com/questions/8891154/unable-to-instantiate-default-tuplizer-org-hibernate-tuple-entity-pojoentitytup)
