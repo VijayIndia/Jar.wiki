@@ -1,6 +1,7 @@
 					     Index:   
                                                 1.DataSource Jar
                                                 2.Mssql Jar
+                                                3.Hibernate Jar
 
 **DataSource Jar:**
 
@@ -71,3 +72,13 @@ We need to **choose** **"Apache DBCP"** because it supports connection pooling.
 [JTDS](http://jtds.sourceforge.net)
 
 [Steps to Connect to JTDS ](http://www.javaonlinelessons.com/jdbc/connect-mssql-server-using-jtds-driver)
+
+**3.Hibernate Jar**
+
+      Hibernate Core Jar is used to use hibernate directly/indirectly.(i.e Even if we use HibernateTemplate from Springframework it access Hibernate Core jar internally),so its mandatory to be included
+
+[Hibernate Jar](https://mvnrepository.com/artifact/org.hibernate/hibernate-core) uses proxy classes from [Javassist](https://mvnrepository.com/artifact/org.javassist/javassist)
+
+References:
+
+[Javassist Usage for Hibernate](https://stackoverflow.com/questions/7297565/javassist-what-is-the-main-idea-and-where-real-use)
