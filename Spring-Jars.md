@@ -1,5 +1,7 @@
-                                            1.Logging Jar(Mandatory Requirement for Spring)
-                                            2.Spring bean Jar (Defining beans in context.xml)
+ 1.[Logging Jar](https://mvnrepository.com/artifact/org.slf4j/slf4j-api)(Mandatory Requirement for Spring)
+
+ 2.[Spring bean Jar](https://mvnrepository.com/artifact/org.springframework/spring-beans) (Defining beans in context.xml)
+
  3.[Spring context jar](https://mvnrepository.com/artifact/org.springframework/spring-context) (For using ApplicationContext)
 
  4.[Spring core jar](https://mvnrepository.com/artifact/org.springframework/spring-core) (Main Spring Functionalities)
